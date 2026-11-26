@@ -55,9 +55,6 @@ body {
 .cartel {
     width: 750px;
     max-width: 100%;
-
-
-
 }
 
 /* PORTADA */
@@ -81,38 +78,26 @@ body {
 }
 
 .portada h1 {
-
-
     letter-spacing: 10px;
 }
 
 .subtitulo {
-
 }
 
 .fecha {
-
-
-
     letter-spacing: 3px;
-
-
 }
 
 /* PRESENTACIÓN */
 
 .presentacion {
-
     text-align: center;
-    
 }
 
 .presentacion h2 {
-
 }
 
 .presentacion p {
-
     line-height: 1.7;
 }
 
